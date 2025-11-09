@@ -1,0 +1,13 @@
+bounds:
+  oil_capacity_l:
+  - 0.3
+  - 7.5
+  coolant_capacity_l:
+  - 0.2
+  - 6.0
+  front_pressure_kpa:
+  - 120
+  - 300
+  rear_pressure_kpa:
+  - 120
+  - 350

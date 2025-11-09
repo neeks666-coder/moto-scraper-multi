@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MotorcycleQuickReference",
+  "type": "object",
+  "required": [
+    "make",
+    "model",
+    "year",
+    "variant"
+  ],
+  "properties": {
+    "make": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "year": {
+      "type": "integer"
+    },
+    "variant": {
+      "type": "string"
+    },
+    "fluids": {
+      "type": "object",
+      "properties": {
+        "oil_grade": {
+          "type": "string"
+        },
+        "oil_capacity_l": {
+          "type": "number"
+        },
+        "coolant_type": {
+          "type": "string"
+        },
+        "coolant_capacity_l": {
+          "type": "number"
+        },
+        "brake_fluid": {
+          "type": "string"
+        }
+      }
+    },
+    "tyres": {
+      "type": "object",
+      "properties": {
+        "front_size": {
+          "type": "string"
+        },
+        "rear_size": {
+          "type": "string"
+        },
+        "front_pressure_kpa": {
+          "type": "number"
+        },
+        "rear_pressure_kpa": {
+          "type": "number"
+        },
+        "min_speed_rating": {
+          "type": "string"
+        }
+      }
+    },
+    "electrical": {
+      "type": "object",
+      "properties": {
+        "spark_plug_code": {
+          "type": "string"
+        },
+        "spark_plug_gap_mm": {
+          "type": "number"
+        },
+        "battery_code": {
+          "type": "string"
+        }
+      }
+    },
+    "torque_common": {
+      "type": "object",
+      "properties": {
+        "axle_front_nm": {
+          "type": "number"
+        },
+        "axle_rear_nm": {
+          "type": "number"
+        },
+        "sump_plug_nm": {
+          "type": "number"
+        },
+        "spark_plug_nm": {
+          "type": "number"
+        }
+      }
+    },
+    "audit": {
+      "type": "object",
+      "properties": {
+        "source_citation": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

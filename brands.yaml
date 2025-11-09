@@ -1,0 +1,12 @@
+brands:
+  bmw:
+    discovery:
+      entry: https://manuals.bmw-motorrad.com/en/rider-manual
+  honda:
+    discovery:
+      entries:
+      - https://owners.honda.com/vehicle-information/owners-manuals
+  ktm:
+    discovery:
+      entries:
+      - https://www.ktm.com/
